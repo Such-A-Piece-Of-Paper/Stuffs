@@ -1,2 +1,2 @@
 # Stuffs
-<img src="https://f2.toyhou.se/file/f2-toyhou-se/images/127599020_vFOErZZJRHzNpHG.jpg" alt="Description of the image"> 
+<img src="https://raw.githubusercontent.com/Such-A-Piece-Of-Paper/Stuffs/refs/heads/main/Screenshot_2026-09-12-11-02-25-59_40deb401b9ffe8e1df2f1cc5ba480b12.jpg" alt="Description of the image"> 
